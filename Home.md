@@ -304,7 +304,25 @@ https://decathlon.hakatashi.com/
 
 ## [第10競技 sandbox能力検定](https://decathlon.hakatashi.com/athlons/2023/sandbox-quiz)
 
-# 配点
+### 実施概要
+
+* TSGのSlackのsandboxを生き抜くのに必要な能力を競います。
+
+#### 🔰初心者向けヒント
+
+* sandboxゲームに慣れ親しんでおくと良いかもしれません。
+
+### ルール
+
+* 競技はQALive上で行います。事前に競技ページを開いて、競技開始まで待機してください。
+* 詳しいルールは当日アナウンスします。
+
+### 獲得得点の計算方法
+
+* QALive上に最終結果として表示された得点が素点となります。
+* 参加者の中で最も高い素点を100点としたときの点数が各参加者の獲得得点となります。
+
+# 🔢配点
 
 * CTF (web): 100点
 * CTF (crypto): 100点
@@ -317,4 +335,4 @@ https://decathlon.hakatashi.com/
 * コードゴルフ: 200点
 * sandbox能力検定: 100点
 
-計: 1300点
+計: **1300点**
