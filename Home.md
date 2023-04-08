@@ -14,6 +14,26 @@
 * 18:00- 第10競技 sandbox能力検定 (15分)
 * 18:15- 結果発表
 
+# ポータルサイト
+
+競技はポータルサイト上で行います。事前に以下のアドレスにアクセスして、TSGのSlackを通してログインができることを確認しておいてください。
+
+https://decathlon.hakatashi.com/
+
+ページの右上にあるLOGINボタンを押します。
+
+<img width="557" alt="image" src="https://user-images.githubusercontent.com/3126484/230712164-0efa8146-c451-495e-91d0-52695fb1869f.png">
+
+別ウィンドウが開きます。右上のワークスペースが「TSG」になっているのを確認した上で「許可する」を押してください。(「TSG」でない場合は選択してください)
+
+<img width="381" alt="image" src="https://user-images.githubusercontent.com/3126484/230712207-9e179595-8337-47fc-9ccd-dd060a862b6d.png">
+
+ページの右上が自分のアイコンになればログイン成功です。
+
+<img width="557" alt="image" src="https://user-images.githubusercontent.com/3126484/230712267-168ac709-7129-4805-b3a3-be302b98deea.png">
+
+# 競技説明
+
 ## [第1競技 CTF (Pwn)](https://decathlon.hakatashi.com/athlons/2023/ctf-pwn)
 ## [第2競技 CTF (Web)](https://decathlon.hakatashi.com/athlons/2023/ctf-web)
 ## [第3競技 CTF (Crypto)](https://decathlon.hakatashi.com/athlons/2023/ctf-crypto)
