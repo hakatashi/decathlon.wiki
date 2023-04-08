@@ -40,6 +40,8 @@ TSG十種競技は、TSGに関連する競技を1日で10種類行い、その�
 
 # ⏲️タイムスケジュール
 
+当日、Slackの#decathlonチャンネルで Google Meet のアドレスを共有します。時間になったらこちらに参加してください。
+
 * 13:00- イベントの説明など
 * 13:15- **第1～4競技 CTF + diff** (120分)
     * CTF (web), CTF (crypto), CTF (pwn), diff を同時に開催します
@@ -72,7 +74,22 @@ https://decathlon.hakatashi.com/
 
 <img width="557" alt="image" src="https://user-images.githubusercontent.com/3126484/230712267-168ac709-7129-4805-b3a3-be302b98deea.png">
 
-# 🏁競技説明
+# 🔊通話について
+
+## Google Meet
+
+* 当日、Slackの#decathlonチャンネルで Google Meet のアドレスを共有します。
+* この通話では主催であるhakatashiがイベントの進行や重要なアナウンスなどを行うので、**イベント参加中は可能な限り開いておいてください。**
+* イベントに関する質問など以外では**マイクをミュートしておいてください。**
+
+## Discord
+
+* イベント参加中、Google Meet と同時にTSGのDiscordに接続して、雑談などを行って構いません。
+    * 主催のhakatashiも雑談に参加する予定です。
+    * 招待リンクはSlackの#sandboxチャンネルの固定リンクに書いてあります。
+* 自由にチャンネルが作れるようになっているので、人が多くなったりした場合は適当に分割してください。
+
+# 競技説明
 
 ## [第1競技 CTF (Pwn)](https://decathlon.hakatashi.com/athlons/2023/ctf-pwn)、[第2競技 CTF (Web)](https://decathlon.hakatashi.com/athlons/2023/ctf-web)、[第3競技 CTF (Crypto)](https://decathlon.hakatashi.com/athlons/2023/ctf-crypto)
 
