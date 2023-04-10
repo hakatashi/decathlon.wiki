@@ -103,6 +103,7 @@ https://decathlon.hakatashi.com/
 #### 🔰初心者向けヒント
 
 * 競技ページに表示される問題文に初心者向けのヒントが表示されます。ぜひ確認してください。
+* CTFが初めての場合は、[ScrapboxのCTFのページ](https://scrapbox.io/tsg/CTF)を事前に確認して、雰囲気をつかんでおきましょう。常設CTFの問題をいくつか解いてみるのもOKです。
 * Pwn問題ではバイナリファイルが渡されます。バイナリを詳しく解析したい場合、事前に[Ghidra](https://ghidra-sre.org/)や[IDA](https://hex-rays.com/ida-free/)をインストールしておくことをおすすめします。
 
 ### ルール
