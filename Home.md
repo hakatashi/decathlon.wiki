@@ -118,6 +118,12 @@ https://decathlon.hakatashi.com/
 * 問題が解けた場合、この競技の獲得得点は 100 × 0.99 ^ [提出順位 (0-indexed)] 点です。
 * 問題が解けなかった場合、この競技の獲得得点は0点となります。
 
+### 送信するスコアについて
+
+問題が解けた場合、ポータルサイトで回答送信時刻を入力してください。回答送信時刻を確認するには、ログインした状態で https://ctf.hakatashi.com/user にアクセスして、Solvesの欄を見てください。
+
+![](https://user-images.githubusercontent.com/3126484/231153631-4b58f07a-70d3-4a16-b41e-85eb9121683f.png)
+
 ## [第4競技 diff](https://decathlon.hakatashi.com/athlons/2023/reversing-diff)
 
 ### 実施概要
