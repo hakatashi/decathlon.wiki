@@ -1,4 +1,4 @@
-![TSG十種競技 2023/04/08 13:00-18:00](https://user-images.githubusercontent.com/3126484/230720433-a37f4370-9ea7-4367-8a51-ffecf06edccc.png)
+![TSG十種競技 2023/04/08 13:00-18:30](https://user-images.githubusercontent.com/3126484/231578273-f086b4c1-6dfe-45e4-98c7-20fd92b7110e.png)
 
 # 📖参加者マニュアル
 
