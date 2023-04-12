@@ -89,7 +89,14 @@ https://decathlon.hakatashi.com/
     * 招待リンクはSlackの#sandboxチャンネルの固定リンクに書いてあります。
 * 自由にチャンネルが作れるようになっているので、人が多くなったりした場合は適当に分割してください。
 
-# 競技説明
+# ⚠️イベント中に質問などがある場合
+
+以下のいずれかの方法で主催のhakatashiに連絡してください。
+
+* イベント進行用の Google Meet でマイクをアンミュートし、hakatashiに声をかける
+* Slackの#decathlonチャンネルで、「@hakatashi」のメンション付きでメッセージを投稿する
+
+# 🏟️競技説明
 
 ## [第1競技 CTF (Pwn)](https://decathlon.hakatashi.com/athlons/2023/ctf-pwn)、[第2競技 CTF (Web)](https://decathlon.hakatashi.com/athlons/2023/ctf-web)、[第3競技 CTF (Crypto)](https://decathlon.hakatashi.com/athlons/2023/ctf-crypto)
 
