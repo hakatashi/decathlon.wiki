@@ -96,6 +96,8 @@ https://decathlon.hakatashi.com/
 * イベント進行用の Google Meet でマイクをアンミュートし、hakatashiに声をかける
 * Slackの#decathlonチャンネルで、「@hakatashi」のメンション付きでメッセージを投稿する
 
+優先度が高くない場合は、それ以外の方法で知らせても大丈夫です (Google MeetのQ&A機能など)
+
 # 🏟️競技説明
 
 ## [第1競技 CTF (Pwn)](https://decathlon.hakatashi.com/athlons/2023/ctf-pwn)、[第2競技 CTF (Web)](https://decathlon.hakatashi.com/athlons/2023/ctf-web)、[第3競技 CTF (Crypto)](https://decathlon.hakatashi.com/athlons/2023/ctf-crypto)
