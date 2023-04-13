@@ -37,7 +37,6 @@ TSG十種競技は、TSGに関連する競技を1日で10種類行い、その�
     * [デモページ](https://decathlon.hakatashi.com/athlons/system-test/codegolf)が公開されています。あらかじめ確認しておくと当日スムーズです。
     * ローカルでの実行用に[Docker](https://www.docker.com/)をインストールしておくと有利かもしれません。
 
-
 # ⏲️タイムスケジュール
 
 当日、Slackの#decathlonチャンネルで Google Meet のアドレスを共有します。時間になったらこちらに参加してください。
@@ -72,6 +71,8 @@ https://decathlon.hakatashi.com/
 ページの右上が自分のアイコンになればログイン成功です。
 
 <img width="557" alt="image" src="https://user-images.githubusercontent.com/3126484/230712267-168ac709-7129-4805-b3a3-be302b98deea.png">
+
+※登録されたユーザー名とアイコンはインターネット上で公開されます。公開されたくない場合は[Settings](https://decathlon.hakatashi.com/settings)から公開しても良い名前とアイコンに変更してください。
 
 # 🔊通話について
 
