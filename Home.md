@@ -60,6 +60,8 @@ TSG十種競技は、TSGに関連する競技を1日で10種類行い、その�
 
 https://decathlon.hakatashi.com/
 
+## ログイン方法
+
 ページの右上にあるLOGINボタンを押します。
 
 <img width="557" alt="image" src="https://user-images.githubusercontent.com/3126484/230712164-0efa8146-c451-495e-91d0-52695fb1869f.png">
@@ -73,6 +75,12 @@ https://decathlon.hakatashi.com/
 <img width="557" alt="image" src="https://user-images.githubusercontent.com/3126484/230712267-168ac709-7129-4805-b3a3-be302b98deea.png">
 
 ※登録されたユーザー名とアイコンはインターネット上で公開されます。公開されたくない場合は[Settings](https://decathlon.hakatashi.com/settings)から公開しても良い名前とアイコンに変更してください。
+
+## エラー
+
+<img width="745" alt="image" src="https://user-images.githubusercontent.com/3126484/231876767-62bd655e-c8e9-4046-bd2b-1a242fe17887.png">
+
+このようなエラーが出た場合は、一時的なものなので、ページをリロードしてください。
 
 # 🔊通話について
 
