@@ -264,6 +264,8 @@ https://decathlon.hakatashi.com/
 * 英語タイピングの速度を競います。
 * 競技にはtypingtest.comの「Certificate」モードを使用します。このモードで3分間タイピングを行い、WPMの高い順にスコアをつけます。
 * **typingtest.comのトップページからではなく、必ず「競技ページ」のリンクからアクセスしてください。**
+* WPMとは結果ページに表示されている 「Net Speed」の欄の値のことを指します。
+    ![](https://user-images.githubusercontent.com/3126484/232177621-531bbc15-0ced-4c4b-8a56-57fe4908fe01.png)
 
 ### ルール
 
