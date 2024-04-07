@@ -352,7 +352,7 @@ https://decathlon.hakatashi.com/
 * 不足している改行や空白などもスコアに影響を及ぼしません。
 * 全角数字を半角で打ち込んでもスコアに影響を及ぼしません。
 
-## [第9競技 コードゴルフ](https://decathlon.hakatashi.com/athlons/2023/codegolf)
+## [第9競技 コードゴルフ](https://decathlon.hakatashi.com/athlons/2024/codegolf)
 
 ### 実施概要
 
