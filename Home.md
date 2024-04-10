@@ -37,6 +37,7 @@ TSG十種競技は、TSGに関連する競技を1日で10種類行い、その�
 * タイピング
     * [練習用ページ](https://decathlon.hakatashi.com/athlons/system-test/typing-japanese)が公開されています。あらかじめプレイして、システムの使用に問題がないか確認しておいてください。
 * 量子コンピューティング
+    * [練習用ページ](https://decathlon.hakatashi.com/athlons/system-test-2/quantum-computing)が公開されています。あらかじめプレイして、システムの使用に問題がないか確認しておいてください。
     * この競技ではプログラミング言語[Python](https://www.python.org/)と、[pennylane](https://pennylane.ai/)という量子コンピューティングのライブラリを使用します。事前にこれらが使用できる環境を整えておくことで当日のデバッグが容易になるでしょう。
     * この競技で出題される量子回路はごく基本的なものです。事前に量子コンピューターの基礎を抑えておくだけでも得点できる可能性が高まるでしょう。
 * コードゴルフ
