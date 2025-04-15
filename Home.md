@@ -1,4 +1,4 @@
-![TSG十種競技 2024/04/14 13:00-19:00](https://github.com/hakatashi/decathlon/assets/3126484/03401f6b-982b-4cee-bc86-e8a587410617)
+![TSG十種競技 2025/04/14 13:00-19:00](https://github.com/hakatashi/decathlon/assets/3126484/03401f6b-982b-4cee-bc86-e8a587410617)
 
 # 📖参加者マニュアル
 
@@ -14,51 +14,57 @@ TSG十種競技は、TSGに関連する競技を1日で10種類行い、その�
 
 それぞれの競技説明の「🔰初心者向けヒント」という欄に必要な情報が載っているので、これを参考にいろいろ試してみてください。何かわからないことが少しでもあれば、Slackの#decathlonまたは#sandboxに投稿してくれれば、TSG部員が可能な範囲でサポートします。
 
-また、**プログラミングを触ったことのない方でも、特に第6競技「ITクイズ」第8競技「タイピング」第10競技「プロンプトエンジニアリング」は楽しんでもらえる**かと思うので、ぜひ時間を縫って参加してください！
+また、**プログラミングを触ったことのない方でも、特に第6競技「ITクイズ」と第9競技「タイピング」は楽しんでもらえる**かと思うので、ぜひ時間を縫って参加してください！
 
 ## 👛あらかじめ準備しておくと良いこと
 
 各競技の、当日までにやっておくと良いかもしれないことをまとめました。
 
-* プロンプトエンジニアリング
-    * **第10競技「プロンプトエンジニアリング」に参加するには必ず事前にプロンプトを提出してもらう必要があります。** 第9競技「コードゴルフ」開始前に十種競技ポータルサイト上でプロンプトの提出を行っておいてください。
-* CTF/diff
+* CTF
     * CTFが初めての場合は、[Scrapboxの「CTF」のページ](https://scrapbox.io/tsg/CTF)を事前に確認して、雰囲気をつかんでおきましょう。常設CTFの問題をいくつか解いてみるのもOKです。
     * CTF (Pwn) ではバイナリファイルが渡されます。バイナリを詳しく解析したい場合、事前に[Ghidra](https://ghidra-sre.org/)や[IDA](https://hex-rays.com/ida-free/)をインストールしておくことをおすすめします。
-    * diffではPythonのバイトコードが渡されます。Pythonのバイトコードの扱いに詳しくない場合、事前に初心者向けヒントを読んでセットアップをしておくことをおすすめします。
-        * また、[練習用ページ](https://decathlon.hakatashi.com/athlons/system-test-2/reversing-diff)が公開されています。あらかじめプレイして、システムの使用に問題がないか確認しておいてください。
+* SQLコンテスト
+    * [練習用ページ](https://decathlon.hakatashi.com/athlons/system-test-2/sql)が公開されています。あらかじめプレイして、システムの使用に問題がないか確認しておいてください。
+    * SQLを触るのが初めての場合は、オンラインの教材などを参考に基本を勉強しておきましょう。例えば、以下のような教材がおすすめです。
+        * [SQL攻略](https://sql.main.jp/)
+        * [SQLZoo](https://sqlzoo.net/wiki/SQL_Tutorial/ja)
+    * 問題形式のチャレンジを解きたい場合は[SQLab](https://sqlab.net/)がおすすめです。
 * ITクイズ
     * [過去問](https://tsg-it-quiz.hkt.sh)が公開されています。当日の問題の半分以上はこのリストの中から出題される予定です。
     * あらかじめ軽く目を通しておくか、予習しておくと有利です。
-* 競プロ早解き
+* 競技プログラミング (早解き)
     * 自分が普段競技プログラミングをする環境を整えておきましょう。
     * **プログラミング**が初めての場合は [AtCoder Programming Guide for beginners](https://atcoder.jp/contests/apg4b) で事前に学習しておきましょう。
     * **競技プログラミング**が初めての場合は [AtCoder Beginners Selection](https://atcoder.jp/contests/abs) で事前に練習しておきましょう。
         * ここまでできたなら当日1、2問は必ず解けるはずです！
+* 証明コンテスト
+    * 本番と同じシステムを用いた[練習用ページ](https://decathlon.hakatashi.com/athlons/system-test-2/proof)が公開されています。あらかじめプレイして、システムの使用に問題がないか確認しておいてください。
+    * このコンテストでは定理証明支援プログラミング言語「[Lean 4](https://lean-lang.org/)」を用いて競技を行います。チュートリアルなどを読んで事前に慣れ親しんでおくと有利です。
+        * チュートリアルの非公式日本語訳: [Theorem Proving in Lean 4 日本語訳](https://aconite-ac.github.io/theorem_proving_in_lean4_ja/)
+    * また、今回のコンテストシステムはハインリヒ・ハイネ大学デュッセルドルフが公開している「[Lean Game Server](https://adam.math.hhu.de/)」と同じものを使用します。
+        * こちらを事前に遊んでおくと本番で有利に立ち回れます。
 * タイピング
     * [練習用ページ](https://decathlon.hakatashi.com/athlons/system-test/typing-japanese)が公開されています。あらかじめプレイして、システムの使用に問題がないか確認しておいてください。
 * 量子コンピューティング
     * [練習用ページ](https://decathlon.hakatashi.com/athlons/system-test-2/quantum-computing)が公開されています。あらかじめプレイして、システムの使用に問題がないか確認しておいてください。
-    * この競技ではプログラミング言語[Python](https://www.python.org/)と、[pennylane](https://pennylane.ai/)という量子コンピューティングのライブラリを使用します。事前にこれらが使用できる環境を整えておくことで当日のデバッグが容易になるでしょう。
+    * この競技ではプログラミング言語[Python](https://www.python.org/)と、[Qiskit](https://www.ibm.com/quantum/qiskit)という量子コンピューティングのライブラリを使用します。事前にこれらが使用できる環境を整えておくことで当日のデバッグが容易になるでしょう。
     * この競技で出題される量子回路はごく基本的なものです。事前に量子コンピューターの基礎を抑えておくだけでも得点できる可能性が高まるでしょう。
-* コードゴルフ
-    * [練習用ページ](https://decathlon.hakatashi.com/athlons/system-test-2/codegolf)が公開されています。あらかじめプレイして、システムの使用に問題がないか確認しておいてください。
-    * なるべくマシンパワーの高いサーバーを用意する予定ですが、当日は提出に時間がかかることが予想されます。ローカルでの実行用に[Docker](https://www.docker.com/)をインストールしておくと便利です。
+    * 教材としては、東京大学素粒子物理国際研究センターが発行する[量子コンピューティング・ワークブック](https://utokyo-icepp.github.io/qc-workbook/ja/welcome.html)がおすすめです。
 
 # ⏲️タイムスケジュール
 
 当日、Slackの#decathlonチャンネルで Google Meet のアドレスを共有します。時間になったらこちらに参加してください。
 
-* 13:00-13:15 イベントの説明など
-* 13:15-15:45 **第1～5競技 CTF + diff + 量子コンピューティング**
-    * CTF (Pwn), CTF (Web), CTF (Crypto), diff, 量子コンピューティング を同時に開催します
+* 13:00-13:15 オープニング
+* 13:15-15:45 **第1～5競技 CTF + SQLコンテスト + 量子コンピューティング**
+  * CTF (Pwn), CTF (Web), CTF (Crypto), SQLコンテスト, 量子コンピューティング を同時に開催します
 * 16:00-16:20 **第6競技 ITクイズ**
-* 16:30-17:00 **第7競技 競プロ早解き**
-* 17:00-17:30 ITクイズ 採点結果発表&解説
-* 17:30-17:45 **第8競技 タイピング (日本語)**
-* 17:45-18:15 **第9競技 コードゴルフ**
-* 18:10-18:45 **第10競技 プロンプトエンジニアリング (鑑賞会)**
-* 18:45-19:00 結果発表
+* 16:30-17:00 **第7競技 競技プログラミング (早解き)**
+* 17:10-17:40 **第8競技 証明コンテスト**
+* 17:45-18:15 ITクイズ 採点結果発表&解説
+* 18:15-18:25 **第9競技 タイピング (日本語)**
+* 18:30-19:00 **第10競技 コードゴルフ**
+* 19:00-19:10 結果発表
 
 # 🌏ポータルサイト
 
@@ -114,7 +120,7 @@ https://decathlon.hakatashi.com/
 
 # 🏟️競技説明
 
-## [第1競技 CTF (Pwn)](https://decathlon.hakatashi.com/athlons/2024/ctf-pwn)、[第2競技 CTF (Web)](https://decathlon.hakatashi.com/athlons/2024/ctf-web)、[第3競技 CTF (Crypto)](https://decathlon.hakatashi.com/athlons/2024/ctf-crypto)
+## [第1競技 CTF (Pwn)](https://decathlon.hakatashi.com/athlons/2025/ctf-pwn)、[第2競技 CTF (Web)](https://decathlon.hakatashi.com/athlons/2025/ctf-web)、[第3競技 CTF (Crypto)](https://decathlon.hakatashi.com/athlons/2025/ctf-crypto)
 
 ### 実施概要
 
@@ -151,7 +157,7 @@ https://decathlon.hakatashi.com/
 
 * **#sig-ctf**: TSGでは定期的に有志がチームを組み、さまざまなオンラインのCTF大会に参加しています。特にSECCONなどの大きな大会ではメンバー全員が全力で大会に取り組んでおり、CTF合宿などもたまに行われます。興味があればぜひ参加してみてください!
 
-## [第4競技 diff](https://decathlon.hakatashi.com/athlons/2024/reversing-diff)
+## [第4競技 diff](https://decathlon.hakatashi.com/athlons/2025/reversing-diff)
 
 ### 実施概要
 
@@ -194,7 +200,7 @@ https://decathlon.hakatashi.com/
 
 * **#sig-ctf**: 「diff」はCTFの1ジャンルであるreversingをテーマにした競技です。興味があればぜひ参加してみてください!
 
-## [第5競技 量子コンピューティング](https://decathlon.hakatashi.com/athlons/2024/quantum-computing)
+## [第5競技 量子コンピューティング](https://decathlon.hakatashi.com/athlons/2025/quantum-computing)
 
 ### 実施概要
 
@@ -222,7 +228,7 @@ https://decathlon.hakatashi.com/
 
 * **#sig-qcon**: TSGでは量子系のコンテストに参加しています。TSGとしてチーム戦に参加することもあるので、初心者の人も経験者の人も気軽に覗いてみてください!
 
-## [第6競技 ITクイズ](https://decathlon.hakatashi.com/athlons/2024/it-quiz)
+## [第6競技 ITクイズ](https://decathlon.hakatashi.com/athlons/2025/it-quiz)
 
 ### 実施概要
 
@@ -285,7 +291,7 @@ https://decathlon.hakatashi.com/
 
 * **#sig-quiz**: TSGのクイズ好きのためのチャンネルです。2週間に一度開催している「ITクイズ」の告知もここで行われるので、ウォッチしたい方はこのチャンネルに加入しておいてください!
 
-## [第7競技 競技プログラミング (早解き)](https://decathlon.hakatashi.com/athlons/2024/atcoder-speedrun)
+## [第7競技 競技プログラミング (早解き)](https://decathlon.hakatashi.com/athlons/2025/atcoder-speedrun)
 
 ### 実施概要
 
@@ -318,7 +324,7 @@ https://decathlon.hakatashi.com/
 
 * **#sig-procon**: 競技プログラミング全般の話題に関するチャンネルです。AtCoderユーザー名をBOTに登録しておけば、TSGのメンバーとコンテストの順位で競い合うことができます!
 
-## [第8競技 タイピング (日本語)](https://decathlon.hakatashi.com/athlons/2024/typing-japanese)
+## [第8競技 タイピング (日本語)](https://decathlon.hakatashi.com/athlons/2025/typing-japanese)
 
 ### 実施概要
 
@@ -354,7 +360,7 @@ https://decathlon.hakatashi.com/
 * 不足している改行や空白などもスコアに影響を及ぼしません。
 * 全角数字を半角で打ち込んでもスコアに影響を及ぼしません。
 
-## [第9競技 コードゴルフ](https://decathlon.hakatashi.com/athlons/2024/codegolf)
+## [第9競技 コードゴルフ](https://decathlon.hakatashi.com/athlons/2025/codegolf)
 
 ### 実施概要
 
@@ -387,7 +393,7 @@ https://decathlon.hakatashi.com/
 
 * **#コードゴルフ大会**: TSGが開催するコードゴルフ大会に関する情報が流れてくるチャンネルです。
 
-## [第10競技 プロンプトエンジニアリング](https://decathlon.hakatashi.com/athlons/2024/prompt-engineering)
+## [第10競技 プロンプトエンジニアリング](https://decathlon.hakatashi.com/athlons/2025/prompt-engineering)
 
 ### 実施概要
 
