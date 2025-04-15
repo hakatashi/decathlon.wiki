@@ -1,6 +1,6 @@
-![TSG十種競技 2025/04/14 13:00-19:00](https://github.com/user-attachments/assets/e808447a-bb0f-467d-93a9-8a51c4d5f3c5)
+![TSG十種競技 2025/04/20 13:00-19:00](https://github.com/user-attachments/assets/e808447a-bb0f-467d-93a9-8a51c4d5f3c5)
 
-# 📖TSG十種競技2025 参加者マニュアル
+# 📖参加者マニュアル
 
 TSG十種競技は、TSGに関連する競技を1日で10種類行い、その総合得点でTSGの王者を決めるイベントです。
 
@@ -29,6 +29,11 @@ TSG十種競技は、TSGに関連する競技を1日で10種類行い、その�
         * [SQL攻略](https://sql.main.jp/)
         * [SQLZoo](https://sqlzoo.net/wiki/SQL_Tutorial/ja)
     * 問題形式のチャレンジを解きたい場合は[SQLab](https://sqlab.net/)がおすすめです。
+* 量子コンピューティング
+    * [練習用ページ](https://decathlon.hakatashi.com/athlons/system-test-2/quantum-computing)が公開されています。あらかじめプレイして、システムの使用に問題がないか確認しておいてください。
+    * この競技ではプログラミング言語[Python](https://www.python.org/)と、[Qiskit](https://www.ibm.com/quantum/qiskit)という量子コンピューティングのライブラリを使用します。事前にこれらが使用できる環境を整えておくことで当日のデバッグが容易になるでしょう。
+    * この競技で出題される量子回路はごく基本的なものです。事前に量子コンピューターの基礎を抑えておくだけでも得点できる可能性が高まるでしょう。
+    * 教材としては、東京大学素粒子物理国際研究センターが発行する[量子コンピューティング・ワークブック](https://utokyo-icepp.github.io/qc-workbook/ja/welcome.html)がおすすめです。
 * ITクイズ
     * [過去問](https://tsg-it-quiz.hkt.sh)が公開されています。当日の問題の半分以上はこのリストの中から出題される予定です。
     * あらかじめ軽く目を通しておくか、予習しておくと有利です。
@@ -45,11 +50,8 @@ TSG十種競技は、TSGに関連する競技を1日で10種類行い、その�
         * こちらを事前に遊んでおくと本番で有利に立ち回れます。
 * タイピング
     * [練習用ページ](https://decathlon.hakatashi.com/athlons/system-test/typing-japanese)が公開されています。あらかじめプレイして、システムの使用に問題がないか確認しておいてください。
-* 量子コンピューティング
-    * [練習用ページ](https://decathlon.hakatashi.com/athlons/system-test-2/quantum-computing)が公開されています。あらかじめプレイして、システムの使用に問題がないか確認しておいてください。
-    * この競技ではプログラミング言語[Python](https://www.python.org/)と、[Qiskit](https://www.ibm.com/quantum/qiskit)という量子コンピューティングのライブラリを使用します。事前にこれらが使用できる環境を整えておくことで当日のデバッグが容易になるでしょう。
-    * この競技で出題される量子回路はごく基本的なものです。事前に量子コンピューターの基礎を抑えておくだけでも得点できる可能性が高まるでしょう。
-    * 教材としては、東京大学素粒子物理国際研究センターが発行する[量子コンピューティング・ワークブック](https://utokyo-icepp.github.io/qc-workbook/ja/welcome.html)がおすすめです。
+* コードゴルフ
+    * [練習用ページ](https://decathlon.hakatashi.com/athlons/system-test-2/codegolf)が公開されています。あらかじめプレイして、システムの使用に問題がないか確認しておいてください。
 
 # ⏲️タイムスケジュール
 
