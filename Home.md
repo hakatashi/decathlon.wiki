@@ -1,4 +1,4 @@
-![TSG十種競技 2025/04/14 13:00-19:00](https://github.com/hakatashi/decathlon/assets/3126484/03401f6b-982b-4cee-bc86-e8a587410617)
+![TSG十種競技 2025/04/14 13:00-19:00](https://github.com/user-attachments/assets/e808447a-bb0f-467d-93a9-8a51c4d5f3c5)
 
 # 📖参加者マニュアル
 
