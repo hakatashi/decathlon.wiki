@@ -1,4 +1,4 @@
-<img width="1920" height="600" alt="TSG十種競技 2026/05/02 12:00-19:00" src="https://github.com/user-attachments/assets/23aa063f-e1eb-489a-90c3-41d82d0b248e" />
+![TSG十種競技 2026/05/02 12:00-19:00](https://github.com/user-attachments/assets/23aa063f-e1eb-489a-90c3-41d82d0b248e)
 
 # 📖参加者マニュアル
 
