@@ -1,4 +1,4 @@
-![TSG十種競技 2025/04/20 13:00-19:00](https://github.com/user-attachments/assets/e808447a-bb0f-467d-93a9-8a51c4d5f3c5)
+<img width="1920" height="600" alt="TSG十種競技 2026/05/02 12:00-19:00" src="https://github.com/user-attachments/assets/23aa063f-e1eb-489a-90c3-41d82d0b248e" />
 
 # 📖参加者マニュアル
 
